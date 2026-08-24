@@ -1,7 +1,11 @@
 function LandingPage() {
+    const imageStyles = {
+        width: "100%",
+        display: "block"
+    }
     return (
         <div>
-            <h1>FoxAveStudios</h1>
+            <img src="./src/assets/foxSignLarge.png" style={imageStyles}/>
         </div>
     )
 }
