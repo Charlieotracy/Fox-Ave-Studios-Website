@@ -5,6 +5,7 @@ function App() {
   return (
     <div>
       <LandingPage />
+      <h1>Studios</h1>
     </div>
   )
 }
